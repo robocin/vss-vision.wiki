@@ -1,24 +1,24 @@
 ## Main Window
 ![](https://github.com/robocin/vss-vision/blob/add-images/src/Images/main_window.png)
 
-### Enable camera view
-####When this button is pressed, the application starts to get frames from the video or camera. The shortcut of this button is the number 1.
+## Enable camera view
+#### When this button is pressed, the application starts to get frames from the video or camera. The shortcut of this button is the number 1.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/enable_cam.png)
 
-### Cut segmentation field
+## Cut segmentation field
 #### This button enables the field crop funtion. You can disable it at any time. The strategy and vision system may not work properly without this option marked. To configure the field crop area see the button beside this one. The shortcut of this button is the number 2.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/cut.png)
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/cut_2.png)
 
-### Enable segmentation and package send
+## Enable segmentation and package send
 #### This button starts the computational vision system.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/enable_vision.png)
 
-### Segmentation configuration
+## Segmentation configuration
 #### This button opens the configuration of the automatic segmentation system in new window. The shortcut of this button is the letter m in the keyboard.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/seg_config.png)
 
-### Maggic Segmentation
+## Maggic Segmentation
 
 [[img/MaggicSegmentation_Icon.png]]
 
@@ -31,30 +31,30 @@ Index
         - [The Hue Pivots](#the-hue-pivots)
         - [Grayscale Filter in RGB](#grayscale-filter-in-rgb)
 
-#### Maggic Vision Dialog
+### Maggic Vision Dialog
 [[top](#maggic-segmentation)]
 This is the Maggic Vision Dialog. In it you can see the most important information about what's going on in the segmentation process.
 
 [[img/MaggicSegmentation_DetailsTab.png]]
 
-#### How does this work?
+### How does this work?
 [[top](#maggic-segmentation)]
 The pipeline:
 - Grayscale Filter in RGB
 - The Hue Pivots
 
-#### Grayscale Filter in RGB
+### Grayscale Filter in RGB
 [[top](#maggic-segmentation)]
 The Grayscale Filter is one of the most important part of the process. With this filter we avoid false-positive classifications of pixels that have low chromatic level, so it's difficult to define which color is in this situation due to noise in light capture and light interference.
 
-#### The Hue Pivots
+### The Hue Pivots
 [[top](#maggic-segmentation)]
 
 [[img/MaggicSegmentation_PinkPivotSelected.png]]
 
 [[img/MaggicSegmentation_LoadConfig_GreenPivotSelected.png]]
 
-#### How to use?
+### How to use?
 [[top](#maggic-segmentation)]
 
 [[img/MaggicSegmentation_DetailsTabLabels.png]]
@@ -68,7 +68,7 @@ We should pay attention to a few things:
 * D - Expected Colors.
 * E - Two trackbars, defining the limits of the Morphological Trackbar mentioned in B.
 
-#### The bars over the color spectrum are called pivots, each pivot labels an Expected Color.
+### The bars over the color spectrum are called pivots, each pivot labels an Expected Color.
 
 The maggic segmentation, maps color codes in one of the Expected Colors, by looking for the closest pivot to where that color code fits in the color spectrum.
 
@@ -80,7 +80,7 @@ To spot the color labeled by a pivot, you can right click on it, so one of the e
 
 The morphological Trackbar applys a morphological operation, in the segmented image, to reduce noise. We can control the morphological trackbar precision by modifying the two trackbars that control the Morphological trackbar limits.
 
-### Blobs size configuration
+## Blobs size configuration
 #### This button opens the configuration of the computational vision system in a new window. The shortcut of this letter v in the keyboard.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/blobs_config.png)
 
