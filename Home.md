@@ -5,14 +5,6 @@ The vss-vision project uses OpenCV to process images from a camera mounted above
 
 The repository includes source code and documentation to help developers get started with the vss-vision project. The project is open source, which means that anyone can contribute to the development and improvement of the software.
 
-## Depedencies:
-```
-Qt5
-OpenCV
-SFML
-TBB
-Protobuf
-```
 ## Documentation
 #### [Build and run](https://github.com/robocin/vss-vision/wiki/Build-and-run)
 #### [How to use](https://github.com/robocin/vss-vision/wiki/How-to-use)
