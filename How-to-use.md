@@ -1,4 +1,3 @@
-# How to use
 ## Main Window
 #### Enable camera view
 
