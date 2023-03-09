@@ -13,3 +13,7 @@ SFML
 TBB
 Protobuf
 ```
+## Documentation
+[Build and run](https://github.com/robocin/vss-vision/wiki/Build-and-run)
+[How to use](https://github.com/robocin/vss-vision/wiki/How-to-use)
+[Protobuf package](https://github.com/robocin/vss-vision/wiki/Protobuf-package)
