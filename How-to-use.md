@@ -2,20 +2,22 @@
 ![](https://github.com/robocin/vss-vision/blob/add-images/src/Images/main_window.png)
 
 ### Enable camera view
-#### When this button is pressed, the application starts to get frames from the video or camera. The shortcut of this button is the number 1.
+[[top](#maggic-segmentation)]
+When this button is pressed, the application starts to get frames from the video or camera. The shortcut of this button is the number 1.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/enable_cam.png)
 
 ### Cut segmentation field
-#### This button enables the field crop funtion. You can disable it at any time. The strategy and vision system may not work properly without this option marked. To configure the field crop area see the button beside this one. The shortcut of this button is the number 2.
+[[top](#maggic-segmentation)]
+This button enables the field crop funtion. You can disable it at any time. The strategy and vision system may not work properly without this option marked. To configure the field crop area see the button beside this one. The shortcut of this button is the number 2.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/cut.png)
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/cut_2.png)
 
 ### Enable segmentation and package send
-#### This button starts the computational vision system.
+This button starts the computational vision system.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/enable_vision.png)
 
 ### Segmentation configuration
-#### This button opens the configuration of the automatic segmentation system in new window. The shortcut of this button is the letter m in the keyboard.
+This button opens the configuration of the automatic segmentation system in new window. The shortcut of this button is the letter m in the keyboard.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/seg_config.png)
 
 ### Maggic Segmentation
@@ -70,7 +72,7 @@ We should pay attention to a few things:
 
 #### The bars over the color spectrum are called pivots, each pivot labels an Expected Color.
 
- The maggic segmentation, maps color codes in one of the Expected Colors, by looking for the closest pivot to where that color code fits in the color spectrum.
+The maggic segmentation, maps color codes in one of the Expected Colors, by looking for the closest pivot to where that color code fits in the color spectrum.
 
 In order to map correctly we need to drag each corresponding pivot to its correct region, depending on the colors we can see in the game image. **This is important because the regions may differ due to light conditions.**
 
@@ -81,7 +83,7 @@ To spot the color labeled by a pivot, you can right click on it, so one of the e
 The morphological Trackbar applys a morphological operation, in the segmented image, to reduce noise. We can control the morphological trackbar precision by modifying the two trackbars that control the Morphological trackbar limits.
 
 ### Blobs size configuration
-#### This button opens the configuration of the computational vision system in a new window. The shortcut of this letter v in the keyboard.
+This button opens the configuration of the computational vision system in a new window. The shortcut of this letter v in the keyboard.
 ![](https://github.com/robocin/vss-vision/blob/main/.wiki/blobs_config.png)
 
 ## Camera configuration
