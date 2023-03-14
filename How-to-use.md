@@ -20,7 +20,7 @@
 
 ## Maggic Segmentation
 
-[[img/MaggicSegmentation_Icon.png]]
+![](https://github.com/robocin/vss-software/wiki/img/MaggicSegmentation_Icon.png)
 
 Have you ever wondered how and why Maggic Segmentation works? Well, we'll try to explain some of the process and details you should care about.
 
@@ -35,7 +35,7 @@ Index
 [[top](#maggic-segmentation)]
 This is the Maggic Vision Dialog. In it you can see the most important information about what's going on in the segmentation process.
 
-[[img/MaggicSegmentation_DetailsTab.png]]
+![](https://github.com/robocin/vss-software/wiki/img/MaggicSegmentation_DetailsTab.png)
 
 ### How does this work?
 [[top](#maggic-segmentation)]
@@ -50,14 +50,14 @@ The Grayscale Filter is one of the most important part of the process. With this
 ### The Hue Pivots
 [[top](#maggic-segmentation)]
 
-[[img/MaggicSegmentation_PinkPivotSelected.png]]
+![](https://github.com/robocin/vss-software/wiki/img/MaggicSegmentation_PinkPivotSelected.png)
 
-[[img/MaggicSegmentation_LoadConfig_GreenPivotSelected.png]]
+![](https://github.com/robocin/vss-software/wiki/img/MaggicSegmentation_LoadConfig_GreenPivotSelected.png)
 
 ### How to use?
 [[top](#maggic-segmentation)]
 
-[[img/MaggicSegmentation_DetailsTabLabels.png]]
+![](https://github.com/robocin/vss-software/wiki/img/MaggicSegmentation_DetailsTabLabels.png)
 
 The above picture shows the details tab, here we can control all the parameters in the maggic segmentation.
 
@@ -76,7 +76,7 @@ In order to map correctly we need to drag each corresponding pivot to its correc
 
 To spot the color labeled by a pivot, you can right click on it, so one of the expected colors highlights itself. To replace a pivot you can left click and drag it to the correct position. The image below shows a pivot spotted.
 
-[[img/MaggicSegmentation_PinkPivotSelected.png]]
+![](https://github.com/robocin/vss-software/wiki/img/MaggicSegmentation_PinkPivotSelected.png)
 
 The morphological Trackbar applys a morphological operation, in the segmented image, to reduce noise. We can control the morphological trackbar precision by modifying the two trackbars that control the Morphological trackbar limits.
 
